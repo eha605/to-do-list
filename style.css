@@ -1,0 +1,118 @@
+* {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-color: #33315d;
+  color: #fff;
+}
+h1 {
+  padding-left: 20px;
+  font-size: 4rem;
+
+  background: linear-gradient(
+    to bottom,
+    #56617a 0%,
+    #494675 30%,
+    #3d396f 60%,
+    #34305f 100%
+  );
+
+  margin: 0 auto;
+  padding-bottom: 30px;
+  padding-top: 60px;
+}
+
+.task {
+  color: mediumorchid;
+  width: 50vw;
+  margin: 0 auto;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  padding: 20px 0;
+  border-bottom: 5px solid #fff;
+  display: flex;
+  justify-content: space-around;
+  background: rgba(255, 255, 255, 0);
+  backdrop-filter: blur(34px);
+  -webkit-backdrop-filter: blur(34px);
+  border-radius: 20px;
+
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5),
+    inset 0 -1px 0 rgba(255, 255, 255, 0),
+    inset 0 0 46px 23px rgba(255, 255, 255, 2.3);
+  position: relative;
+  overflow: hidden;
+}
+.icon {
+  font-size: 22px;
+  opacity: 0.4;
+}
+.icon:hover {
+  font-size: 30px;
+  transition: all 0.7s;
+  cursor: pointer;
+  color: orange;
+  opacity: 1;
+}
+.icon-angry2 {
+  color: yellow;
+  font-size: 24px;
+}
+p {
+  font-size: 22px;
+  color: #33315d;
+}
+h2 {
+  margin-top: 100px;
+  margin-bottom: 40px;
+  font-size: 40px;
+}
+input {
+  padding: 15px;
+  border-radius: 6px;
+  width: 20vw;
+  text-align: center;
+}
+button {
+  all: unset;
+}
+.icon-upload {
+  font-size: 35px;
+  margin-left: 50px;
+  position: relative;
+  top: 8px;
+}
+.icon-upload:hover {
+  font-size: 65px;
+  color: green;
+  transition: 0.4s;
+}
+
+/* for javascript */
+
+.dn {
+  display: none;
+}
+
+.icon-heart {
+  font-size: 23px;
+  color: rgb(255, 102, 102);
+}
+
+.icon-heart:hover {
+  font-size: 25px;
+  transition: 0.2s;
+}
+
+.finish {
+  text-decoration-line: line-through;
+  text-decoration-style: wavy;
+}
+
+form {
+  margin-bottom: 200px;
+}
